@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Database (don’t upload live DB)
+*.db
+
+# Env secrets
+.env
+
+# Node (if you later add frontend)
+node_modules/
+dist/
